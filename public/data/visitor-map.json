@@ -1,5 +1,5 @@
 {
-  "total": 247,
+  "total": 250,
   "counts": {
     "BD": 2,
     "BR": 1,
@@ -9,10 +9,10 @@
     "JP": 24,
     "KR": 2,
     "MO": 2,
-    "MY": 3,
+    "MY": 4,
     "SG": 55,
     "TW": 21,
-    "US": 44,
+    "US": 46,
     "VE": 1
   },
   "daily": {
@@ -252,7 +252,11 @@
     },
     "2026-12-01": {
       "BD": 2,
-      "HK": 1
+      "HK": 1,
+      "MY": 1
+    },
+    "2026-12-02": {
+      "US": 2
     }
   },
   "referrers": {
@@ -463,8 +467,12 @@
       "direct": 1
     },
     "2026-12-01": {
-      "direct": 1,
+      "direct": 2,
       "google.com": 2
+    },
+    "2026-12-02": {
+      "bing.com": 1,
+      "direct": 1
     }
   },
   "cities": [
@@ -508,6 +516,13 @@
       "city": "Council Bluffs",
       "lat": 41.26194,
       "lon": -95.86083,
+      "count": 5
+    },
+    {
+      "country": "MY",
+      "city": "Sepang",
+      "lat": 2.6931,
+      "lon": 101.7498,
       "count": 4
     },
     {
@@ -522,13 +537,6 @@
       "city": "Kwai Chung",
       "lat": 22.36828,
       "lon": 114.13877,
-      "count": 3
-    },
-    {
-      "country": "MY",
-      "city": "Sepang",
-      "lat": 2.6931,
-      "lon": 101.7498,
       "count": 3
     },
     {
@@ -635,7 +643,14 @@
       "lat": 28.1614,
       "lon": -81.60174,
       "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Glenview",
+      "lat": 42.06975,
+      "lon": -87.78784,
+      "count": 1
     }
   ],
-  "updated": "2026-12-01T09:18:35.086Z"
+  "updated": "2026-12-02T15:58:57.439Z"
 }
