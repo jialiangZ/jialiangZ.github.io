@@ -1,5 +1,5 @@
 {
-  "citedby": 49,
+  "citedby": 50,
   "publications": {
     "zk2uLXoAAAAJ:UeHWp8X0CEIC": {
       "title": "Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models",
@@ -19,11 +19,11 @@
     },
     "zk2uLXoAAAAJ:zYLM7Y9cAGgC": {
       "title": "Probing the difficulty perception mechanism of large language models",
-      "num_citations": 13
+      "num_citations": 14
     },
     "probing the difficulty perception mechanism of large language models": {
       "title": "Probing the difficulty perception mechanism of large language models",
-      "num_citations": 13
+      "num_citations": 14
     },
     "zk2uLXoAAAAJ:qjMakFHDy7sC": {
       "title": "Frequency-compensated network for daily Arctic sea ice concentration prediction",
@@ -35,5 +35,5 @@
     }
   },
   "source": "google-scholar",
-  "updated": "2026-12-04 23:35:13"
+  "updated": "2026-12-05 22:52:55"
 }
