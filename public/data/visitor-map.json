@@ -1,12 +1,12 @@
 {
-  "total": 263,
+  "total": 268,
   "counts": {
     "BD": 2,
     "BR": 1,
     "DE": 1,
     "GB": 1,
-    "HK": 91,
-    "JP": 34,
+    "HK": 95,
+    "JP": 35,
     "KR": 2,
     "MO": 2,
     "MY": 5,
@@ -277,7 +277,10 @@
       "US": 1
     },
     "2026-12-08": {
-      "JP": 1
+      "JP": 2
+    },
+    "2026-12-09": {
+      "HK": 4
     }
   },
   "referrers": {
@@ -513,7 +516,11 @@
       "google.com": 1
     },
     "2026-12-08": {
-      "direct": 1
+      "direct": 2
+    },
+    "2026-12-09": {
+      "direct": 1,
+      "google.com": 3
     }
   },
   "cities": [
@@ -522,7 +529,7 @@
       "city": "Hong Kong",
       "lat": 22.27832,
       "lon": 114.17469,
-      "count": 83
+      "count": 85
     },
     {
       "country": "SG",
@@ -536,7 +543,7 @@
       "city": "Tokyo",
       "lat": 35.6895,
       "lon": 139.69171,
-      "count": 34
+      "count": 35
     },
     {
       "country": "US",
@@ -578,6 +585,13 @@
       "city": "Kwai Chung",
       "lat": 22.36828,
       "lon": 114.13877,
+      "count": 3
+    },
+    {
+      "country": "HK",
+      "city": "Sha Tin",
+      "lat": 22.38333,
+      "lon": 114.18333,
       "count": 3
     },
     {
@@ -693,13 +707,6 @@
       "count": 1
     },
     {
-      "country": "HK",
-      "city": "Sha Tin",
-      "lat": 22.38333,
-      "lon": 114.18333,
-      "count": 1
-    },
-    {
       "country": "US",
       "city": "San Jose",
       "lat": 37.33939,
@@ -707,5 +714,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-08T06:41:31.352Z"
+  "updated": "2026-12-09T04:36:51.414Z"
 }
