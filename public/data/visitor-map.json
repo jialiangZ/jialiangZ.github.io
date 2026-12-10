@@ -1,18 +1,18 @@
 {
-  "total": 268,
+  "total": 274,
   "counts": {
     "BD": 2,
     "BR": 1,
     "DE": 1,
     "GB": 1,
-    "HK": 95,
-    "JP": 35,
+    "HK": 97,
+    "JP": 37,
     "KR": 2,
     "MO": 2,
     "MY": 5,
     "SG": 55,
     "TW": 21,
-    "US": 47,
+    "US": 49,
     "VE": 1
   },
   "daily": {
@@ -280,7 +280,13 @@
       "JP": 2
     },
     "2026-12-09": {
-      "HK": 4
+      "HK": 5,
+      "JP": 1,
+      "US": 2
+    },
+    "2026-12-10": {
+      "HK": 1,
+      "JP": 1
     }
   },
   "referrers": {
@@ -519,8 +525,12 @@
       "direct": 2
     },
     "2026-12-09": {
+      "direct": 4,
+      "google.com": 4
+    },
+    "2026-12-10": {
       "direct": 1,
-      "google.com": 3
+      "google.com": 1
     }
   },
   "cities": [
@@ -529,7 +539,7 @@
       "city": "Hong Kong",
       "lat": 22.27832,
       "lon": 114.17469,
-      "count": 85
+      "count": 86
     },
     {
       "country": "SG",
@@ -543,7 +553,7 @@
       "city": "Tokyo",
       "lat": 35.6895,
       "lon": 139.69171,
-      "count": 35
+      "count": 37
     },
     {
       "country": "US",
@@ -574,6 +584,13 @@
       "count": 5
     },
     {
+      "country": "HK",
+      "city": "Sha Tin",
+      "lat": 22.38333,
+      "lon": 114.18333,
+      "count": 4
+    },
+    {
       "country": "US",
       "city": "Dallas",
       "lat": 32.78306,
@@ -581,17 +598,17 @@
       "count": 3
     },
     {
-      "country": "HK",
-      "city": "Kwai Chung",
-      "lat": 22.36828,
-      "lon": 114.13877,
+      "country": "US",
+      "city": "Santa Clara",
+      "lat": 37.3483,
+      "lon": -121.9844,
       "count": 3
     },
     {
       "country": "HK",
-      "city": "Sha Tin",
-      "lat": 22.38333,
-      "lon": 114.18333,
+      "city": "Kwai Chung",
+      "lat": 22.36828,
+      "lon": 114.13877,
       "count": 3
     },
     {
@@ -606,13 +623,6 @@
       "city": "Seoul",
       "lat": 37.566,
       "lon": 126.9784,
-      "count": 2
-    },
-    {
-      "country": "US",
-      "city": "Santa Clara",
-      "lat": 37.3483,
-      "lon": -121.9844,
       "count": 2
     },
     {
@@ -712,7 +722,14 @@
       "lat": 37.33939,
       "lon": -121.89496,
       "count": 1
+    },
+    {
+      "country": "US",
+      "city": "New York City",
+      "lat": 40.71427,
+      "lon": -74.00597,
+      "count": 1
     }
   ],
-  "updated": "2026-12-09T04:36:51.414Z"
+  "updated": "2026-12-10T08:45:10.617Z"
 }
