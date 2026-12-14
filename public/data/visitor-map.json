@@ -1,5 +1,5 @@
 {
-  "total": 277,
+  "total": 281,
   "counts": {
     "BD": 2,
     "BR": 1,
@@ -10,9 +10,9 @@
     "KR": 2,
     "MO": 2,
     "MY": 5,
-    "SG": 55,
-    "TW": 22,
-    "US": 50,
+    "SG": 56,
+    "TW": 23,
+    "US": 52,
     "VE": 1
   },
   "daily": {
@@ -291,6 +291,14 @@
     "2026-12-12": {
       "TW": 1,
       "US": 1
+    },
+    "2026-12-13": {
+      "TW": 1,
+      "US": 1
+    },
+    "2026-12-14": {
+      "SG": 1,
+      "US": 1
     }
   },
   "referrers": {
@@ -538,6 +546,13 @@
     },
     "2026-12-12": {
       "direct": 2
+    },
+    "2026-12-13": {
+      "direct": 2
+    },
+    "2026-12-14": {
+      "bing.com": 1,
+      "direct": 1
     }
   },
   "cities": [
@@ -553,7 +568,7 @@
       "city": "Singapore",
       "lat": 1.28967,
       "lon": 103.85007,
-      "count": 55
+      "count": 56
     },
     {
       "country": "JP",
@@ -574,7 +589,7 @@
       "city": "Taipei",
       "lat": 25.05306,
       "lon": 121.52639,
-      "count": 22
+      "count": 23
     },
     {
       "country": "US",
@@ -654,6 +669,20 @@
       "count": 2
     },
     {
+      "country": "US",
+      "city": "San Jose",
+      "lat": 37.33939,
+      "lon": -121.89496,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "city": "El Segundo",
+      "lat": 33.91918,
+      "lon": -118.41647,
+      "count": 2
+    },
+    {
       "country": "HK",
       "city": "Tung Chung",
       "lat": 22.28783,
@@ -725,25 +754,11 @@
     },
     {
       "country": "US",
-      "city": "San Jose",
-      "lat": 37.33939,
-      "lon": -121.89496,
-      "count": 1
-    },
-    {
-      "country": "US",
       "city": "New York City",
       "lat": 40.71427,
       "lon": -74.00597,
       "count": 1
-    },
-    {
-      "country": "US",
-      "city": "El Segundo",
-      "lat": 33.91918,
-      "lon": -118.41647,
-      "count": 1
     }
   ],
-  "updated": "2026-12-13T08:25:03.290Z"
+  "updated": "2026-12-14T08:55:46.829Z"
 }
