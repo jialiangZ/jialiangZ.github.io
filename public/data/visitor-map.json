@@ -1,5 +1,5 @@
 {
-  "total": 284,
+  "total": 285,
   "counts": {
     "BD": 2,
     "BR": 1,
@@ -10,7 +10,7 @@
     "JP": 38,
     "KR": 2,
     "MO": 2,
-    "MY": 5,
+    "MY": 6,
     "SG": 58,
     "TW": 23,
     "US": 52,
@@ -302,7 +302,8 @@
       "US": 1
     },
     "2026-12-16": {
-      "ID": 1
+      "ID": 1,
+      "MY": 1
     }
   },
   "referrers": {
@@ -559,7 +560,8 @@
       "direct": 3
     },
     "2026-12-16": {
-      "bing.com": 1
+      "bing.com": 1,
+      "direct": 1
     }
   },
   "cities": [
@@ -599,17 +601,17 @@
       "count": 23
     },
     {
-      "country": "US",
-      "city": "Council Bluffs",
-      "lat": 41.26194,
-      "lon": -95.86083,
-      "count": 5
-    },
-    {
       "country": "MY",
       "city": "Sepang",
       "lat": 2.6931,
       "lon": 101.7498,
+      "count": 6
+    },
+    {
+      "country": "US",
+      "city": "Council Bluffs",
+      "lat": 41.26194,
+      "lon": -95.86083,
       "count": 5
     },
     {
@@ -774,5 +776,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-16T09:09:04.221Z"
+  "updated": "2026-12-17T01:20:02.374Z"
 }
