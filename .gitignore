@@ -14,3 +14,4 @@ dist/
 *.sqlite3
 citation-crawler/results/
 npm-debug.log*
+articles/
