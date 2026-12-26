@@ -1,9 +1,9 @@
 {
-  "total": 299,
+  "total": 303,
   "counts": {
     "BD": 2,
     "BR": 1,
-    "DE": 1,
+    "DE": 2,
     "GB": 1,
     "HK": 97,
     "ID": 1,
@@ -13,7 +13,7 @@
     "MY": 8,
     "SG": 61,
     "TW": 23,
-    "US": 54,
+    "US": 57,
     "VE": 1
   },
   "daily": {
@@ -334,6 +334,10 @@
     },
     "2026-12-25": {
       "JP": 1
+    },
+    "2026-12-26": {
+      "DE": 1,
+      "US": 3
     }
   },
   "referrers": {
@@ -621,6 +625,9 @@
     },
     "2026-12-25": {
       "direct": 1
+    },
+    "2026-12-26": {
+      "direct": 4
     }
   },
   "cities": [
@@ -674,6 +681,13 @@
       "count": 5
     },
     {
+      "country": "US",
+      "city": "Santa Clara",
+      "lat": 37.3483,
+      "lon": -121.9844,
+      "count": 5
+    },
+    {
       "country": "HK",
       "city": "Sha Tin",
       "lat": 22.38333,
@@ -695,17 +709,17 @@
       "count": 3
     },
     {
-      "country": "US",
-      "city": "Santa Clara",
-      "lat": 37.3483,
-      "lon": -121.9844,
-      "count": 3
-    },
-    {
       "country": "HK",
       "city": "Kwai Chung",
       "lat": 22.36828,
       "lon": 114.13877,
+      "count": 3
+    },
+    {
+      "country": "US",
+      "city": "San Jose",
+      "lat": 37.33939,
+      "lon": -121.89496,
       "count": 3
     },
     {
@@ -734,13 +748,6 @@
       "city": "Dhaka",
       "lat": 23.7104,
       "lon": 90.40744,
-      "count": 2
-    },
-    {
-      "country": "US",
-      "city": "San Jose",
-      "lat": 37.33939,
-      "lon": -121.89496,
       "count": 2
     },
     {
@@ -833,7 +840,14 @@
       "lat": -6.2802,
       "lon": 106.9757,
       "count": 1
+    },
+    {
+      "country": "DE",
+      "city": "Munich",
+      "lat": 48.1345,
+      "lon": 11.571,
+      "count": 1
     }
   ],
-  "updated": "2026-12-25T23:46:21.721Z"
+  "updated": "2026-12-26T23:27:46.372Z"
 }
